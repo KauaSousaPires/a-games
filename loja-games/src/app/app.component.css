@@ -1,0 +1,23 @@
+
+/* Efeito de zoom nos cards de produtos */
+.product-card {
+  transition: transform 0.3s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-10px);
+}
+
+.product-card img {
+  transition: transform 0.5s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1);
+}
+
+/* Ajuste na Logo */
+.navbar-brand img {
+    border-radius: 8px; /* Deixa a logo levemente arredondada */
+}

@@ -1,0 +1,49 @@
+.example-spacer {
+    flex: 1 1 auto;
+  }
+
+span{
+    padding: 10px;
+}
+
+  img{
+    height: 50px;
+    width: 50px;  
+  }
+
+  a{
+    text-decoration: none;
+    color: white;
+  }
+
+  mat-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Estilizando a imagem da logo */
+mat-toolbar img {
+  height: 45px; /* Define um tamanho fixo */
+  width: 45px;
+  border-radius: 50%; /* Deixa redonda */
+  object-fit: cover;
+  margin-right: 15px;
+  vertical-align: middle;
+  border: 2px solid white; /* Um contorno para destacar */
+  transition: transform 0.3s;
+}
+
+mat-toolbar img:hover {
+  transform: scale(1.1); /* Efeito ao passar o mouse */
+}
+
+.example-spacer {
+  flex: 1 1 auto; /* Isso garante que o Login vá para o final */
+}
+
+mat-toolbar a {
+    text-decoration: none;
+    color: white;
+    margin-right: 20px;
+}
